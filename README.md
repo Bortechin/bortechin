@@ -18,6 +18,18 @@ When something I build turns out to be useful for other people too, it ends up h
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://bortechin.github.io/mahalle-ligi/"><img src="assets/mahalle-ligi.svg" width="100%" alt="Mahalle Ligi"></a>
+      <p>Four AI models each coded a street football team. Have your favorite one write yours and beat the champion, right in the browser.</p>
+      <p><a href="https://bortechin.github.io/mahalle-ligi/"><b>Play now →</b></a>&nbsp;&nbsp;<a href="https://github.com/Bortechin/mahalle-ligi">Open the repo</a><br><sub>3D browser game · JavaScript · in Turkish</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bortechin/borte"><img src="assets/borte.svg" width="100%" alt="Börte"></a>
+      <p>One memory for all your AIs. Searches your Claude Code, Codex, Antigravity and Grok chats on your own computer, and keeps a copy.</p>
+      <p><a href="https://github.com/Bortechin/borte"><b>Open the repo →</b></a><br><sub>Desktop search · JavaScript · Turkish and English</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Bortechin/ctxaudit"><img src="assets/ctxaudit.svg" width="100%" alt="ctxaudit"></a>
       <p>Checks your <code>AGENTS.md</code>, <code>CLAUDE.md</code> and Cursor rules for dead paths, missing scripts and token bloat.</p>
       <p><a href="https://github.com/Bortechin/ctxaudit"><b>Open the repo →</b></a><br><sub>Command line · JavaScript · MIT</sub></p>
